@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hernandez Tree Service | Sample website</title>
+<meta name="description" content="Family owned, licensed and insured, with more than 25 years of experience. Estimates are free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#1B2A17;--accent:#2C6427;--on:#FFFFFF;--sky:#E0EEDC;--soil:#6E5238;--deep:#22381D;--head:'Bitter',Georgia,serif;--body:'Source Sans 3',Arial,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sample{background:var(--ink);color:#fff;font-size:.875rem;padding:8px var(--pad);text-align:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.hero{background:var(--sky)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+header.wrap{padding-top:22px;padding-bottom:22px}
+.brand{font-family:var(--head);font-weight:700;font-size:1.25rem;line-height:1.15;text-decoration:none;max-width:17em}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);font:700 1.125rem/1.2 var(--body);padding:16px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(.92)}
+nav .btn{font-size:1rem;padding:12px 18px;font-weight:700}
+nav .btn:hover{text-decoration:none}
+.intro{padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(20px,3vw,36px)}
+h1{font-size:clamp(2.3rem,5.6vw,4.25rem);max-width:15em;letter-spacing:-.015em}
+.intro p{font-size:1.2rem;max-width:36em;margin-top:18px}
+.act{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+.act .alt{font-weight:600;text-underline-offset:4px}
+.scene{overflow:hidden;line-height:0}
+.scene svg{width:100%;height:auto;display:block}
+.scene text{font:600 19px var(--body)}
+.services{position:relative;margin-top:-2px;background:var(--deep);color:#fff;padding:clamp(48px,7vw,88px) 0}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.rows{margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.rows div{border-top:1px solid rgba(255,255,255,.35);padding:22px 0 28px}
+.rows dt{font-family:var(--head);font-weight:700;font-size:1.375rem;line-height:1.2}
+.rows dd{margin:8px 0 0;max-width:34em}
+.help{padding:clamp(48px,7vw,88px) 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start}
+.split>div>p{margin-top:16px;max-width:32em}
+.help ul,.help ol{margin:0;padding:0 0 0 1.3em;font-size:1.15rem}
+.help li{padding:0 0 18px 8px}
+.help li::marker{font-weight:700}
+.about{background:var(--sky);padding:clamp(48px,7vw,88px) 0}
+.towns{list-style:none;margin:0;padding:0;font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
+.contact{padding:clamp(48px,7vw,88px) 0}
+.big{display:inline-block;font-family:var(--head);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin-top:18px;text-decoration-thickness:3px;text-underline-offset:6px;white-space:nowrap}
+address{font-style:normal;margin-top:20px}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:400 1.0625rem/1.4 var(--body);color:var(--ink);padding:13px 14px;border:1.5px solid #7d868d;border-radius:6px;background:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-self:start}
+#sent{font-weight:600;min-height:1.6em}
+footer{background:var(--ink);color:#fff;padding:32px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.bar{display:none}
+@media(max-width:780px){
+ nav a:not(.btn){display:none}
+ header.wrap{padding-top:18px;padding-bottom:10px}
+ .scene .wide{display:none}
+ .brand{font-size:1.1rem}
+ .scene svg{width:800px;margin-left:calc(50vw - 420px)}
+ .rows,.split{grid-template-columns:1fr}
+ nav .btn{display:none}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #cfd5d9;z-index:2}
+ .bar .btn{display:block;text-align:center}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sample">Sample website for Hernandez Tree Service. Not a live site. Details to be confirmed by the owner.</div>
+<div class="hero" id="top">
+ <header class="wrap">
+  <a class="brand" href="#top">Hernandez Tree Service</a>
+  <nav><a href="#services">Services</a><a href="#area">Service area</a><a href="#contact">Contact</a><a class="btn" href="tel:+19315391098">Call (931) 539-1098</a></nav>
+ </header>
+ <div class="wrap intro">
+  <h1>Tree trimming and removal in McMinnville</h1>
+  <p>Family owned, licensed and insured, with more than 25 years of experience. Estimates are free.</p>
+  <div class="act"><a class="btn" href="tel:+19315391098">Call (931) 539-1098</a><a class="alt" href="https://www.facebook.com/p/Hernandez-Tree-Service-100091950714513/">Message us on Facebook</a></div>
+ </div>
+ <div class="scene"><svg viewBox="0 0 1200 400" role="img" aria-label="Drawing of a large tree with a limb reaching over a house, a trimmed tree and a stump">
+<rect y="340" width="1200" height="60" fill="var(--soil)"/><path d="M0 378Q300 360 600 376T1200 370V400H0Z" fill="var(--deep)"/><rect y="334" width="1200" height="10" fill="#4f7d35"/>
+<path d="M720 336V232H960V336Z" fill="#fff"/><path d="M692 238 840 150 988 238Z" fill="var(--ink)"/><rect x="820" y="274" width="42" height="62" fill="#b4552d"/><rect x="746" y="262" width="44" height="34" fill="var(--sky)" stroke="var(--ink)" stroke-width="4"/><rect x="892" y="262" width="44" height="34" fill="var(--sky)" stroke="var(--ink)" stroke-width="4"/>
+<path d="M506 338Q530 250 520 150H566Q562 250 588 338Z" fill="#5b4030"/><path d="M556 214Q640 190 716 126M528 200Q480 170 440 150" fill="none" stroke="#5b4030" stroke-width="18" stroke-linecap="round"/>
+<g fill="#3f7a36"><circle cx="540" cy="92" r="84"/><circle cx="450" cy="126" r="62"/><circle cx="632" cy="112" r="66"/><circle cx="722" cy="112" r="50"/></g><g fill="#5a9a48"><circle cx="520" cy="70" r="48"/><circle cx="436" cy="112" r="34"/><circle cx="632" cy="92" r="36"/><circle cx="724" cy="98" r="26"/></g>
+<path d="M664 60V210" stroke="#fff" stroke-width="5" stroke-dasharray="12 10"/>
+<path d="M232 338V214H252V338Z" fill="#5b4030"/><ellipse cx="242" cy="170" rx="56" ry="76" fill="#5a9a48"/>
+<path d="M352 338Q362 318 360 300H414Q412 318 424 338Z" fill="#5b4030"/><ellipse cx="387" cy="300" rx="27" ry="9" fill="#d9b483"/><ellipse cx="387" cy="300" rx="14" ry="4.500" fill="none" stroke="#5b4030" stroke-width="2"/>
+<path d="M1060 338V256H1076V338Z" fill="#5b4030"/><ellipse cx="1068" cy="216" rx="44" ry="60" fill="#3f7a36"/>
+</svg>
+</div>
+</div>
+<main>
+<section class="services" id="services"><div class="wrap">
+ <h2>What we do</h2>
+ <dl class="rows"><div><dt>Tree removal</dt><dd>Dead, leaning or unwanted trees taken down.</dd></div><div><dt>Trimming</dt><dd>Limbs cut back from roofs, driveways and yards.</dd></div><div><dt>Topping</dt><dd>Tall trees brought down to a safer height.</dd></div><div><dt>Pruning</dt><dd>Dead and crowded branches taken out.</dd></div></dl>
+</div></section>
+<section class="help"><div class="wrap split"><div><h2>When to call about a tree</h2><p>If a tree or limb is touching a power line, stay well back and call the power company first.</p></div><ul><li>Dead limbs are hanging over the house or driveway.</li><li>The tree has started to lean, or leans more after a storm.</li><li>Mushrooms are growing at the base.</li><li>The trunk is cracked or hollow.</li></ul></div></section>
+<section class="about" id="area"><div class="wrap split">
+ <div><h2>McMinnville and nearby</h2><p>We'll come out, look at the tree and give you a free estimate.</p></div>
+ <ul class="towns"><li>McMinnville</li><li>Morrison</li><li>Surrounding areas</li></ul>
+</div></section>
+<section class="contact" id="contact"><div class="wrap split">
+ <div><h2>Get a free estimate</h2><a class="big" href="tel:+19315391098">(931) 539-1098</a><address>678 Sullivan Rd<br>McMinnville, TN</address></div>
+ <form id="f">
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+  <label>What do you need?<select name="need"><option>Tree removal</option><option>Trimming</option><option>Topping</option><option>Pruning</option><option>Something else</option></select></label>
+  <label>Anything we should know?<textarea name="note"></textarea></label>
+  <button class="btn">Request a call back</button>
+  <p id="sent" role="status"></p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Hernandez Tree Service</span><a href="https://www.facebook.com/p/Hernandez-Tree-Service-100091950714513/">Facebook</a><a href="tel:+19315391098">(931) 539-1098</a></div></footer>
+<div class="bar"><a class="btn" href="tel:+19315391098">Call (931) 539-1098</a></div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample, so nothing was sent. On the finished site, this request would go to the owner.'});
+</script>
+</body>
+</html>
